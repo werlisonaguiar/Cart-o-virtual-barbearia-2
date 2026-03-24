@@ -1,0 +1,201 @@
+/* RESET */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Segoe UI', Arial, sans-serif;
+}
+
+/* FUNDO GERAL */
+body {
+  background: #121212;
+  color: #ffffff;
+  line-height: 1.6;
+}
+
+/* HEADER */
+header {
+  background: linear-gradient(rgba(0,0,0,0.7), rgba(0,0,0,0.7)),
+              url('https://images.unsplash.com/photo-1621605815971-fbc98d665033?q=80&w=1200') center/cover;
+  text-align: center;
+  padding: 80px 20px;
+}
+
+header h1 {
+  font-size: 40px;
+  color: #ff3c00;
+}
+
+header p {
+  margin: 10px 0 20px;
+  color: #ccc;
+}
+
+/* BOTÕES */
+a {
+  display: inline-block;
+  margin: 10px;
+  padding: 12px 25px;
+  background: #ff3c00;
+  color: #fff;
+  text-decoration: none;
+  border-radius: 8px;
+  transition: 0.3s;
+}
+
+a:hover {
+  background: #ff5a2a;
+  transform: scale(1.05);
+}
+
+/* SEÇÕES */
+section {
+  padding: 50px 20px;
+  text-align: center;
+}
+
+/* TÍTULOS */
+h2 {
+  margin-bottom: 20px;
+  font-size: 28px;
+  color: #ff3c00;
+}
+
+h3 {
+  margin: 15px 0;
+}
+
+/* LISTAS */
+ul {
+  list-style: none;
+}
+
+li {
+  padding: 5px 0;
+  color: #ccc;
+}
+
+/* CARDS DOS SERVIÇOS */
+#servicos div {
+  background: #1e1e1e;
+  margin: 20px auto;
+  padding: 20px;
+  border-radius: 12px;
+  max-width: 400px;
+  transition: 0.3s;
+}
+
+#servicos div:hover {
+  transform: scale(1.03);
+}
+
+/* GALERIA */
+section img {
+  width: 250px;
+  height: 200px;
+  object-fit: cover;
+  margin: 10px;
+  border-radius: 10px;
+  transition: 0.3s;
+}
+
+section img:hover {
+  transform: scale(1.05);
+}
+
+/* AVALIAÇÕES */
+section p {
+  color: #b3b3b3;
+}
+
+/* LOCALIZAÇÃO BOTÃO */
+section a {
+  margin-top: 15px;
+}
+
+/* RODAPÉ */
+footer {
+  background: #1e1e1e;
+  padding: 20px;
+  text-align: center;
+  color: #aaa;
+  font-size: 14px;
+}
+
+
+
+.galeria-container {
+  position: relative;
+  background: #1e1e1e;
+  padding: 20px;
+  border-radius: 15px;
+  overflow: hidden;
+}
+
+/* GALERIA */
+.galeria {
+  display: flex;
+  overflow-x: auto;
+  gap: 15px;
+  scroll-behavior: smooth;
+}
+
+.galeria::-webkit-scrollbar {
+  display: none;
+}
+
+/* IMAGENS */
+.galeria img {
+  min-width: 250px;
+  height: 200px;
+  object-fit: cover;
+  border-radius: 10px;
+  transition: 0.3s;
+}
+
+/* EFEITO HOVER */
+.galeria img:hover {
+  transform: scale(1.1);
+}
+
+/* SETAS */
+.seta {
+  position: absolute;
+  top: 50%;
+  transform: translateY(-50%);
+  background: rgba(0,0,0,0.6);
+  color: #fff;
+  border: none;
+  font-size: 30px;
+  padding: 10px;
+  cursor: pointer;
+  border-radius: 50%;
+  z-index: 10;
+  transition: 0.3s;
+}
+
+.seta:hover {
+  background: #ff3c00;
+}
+
+.esquerda {
+  left: 10px;
+}
+
+.direita {
+  right: 10px;
+}
+
+
+
+/* RESPONSIVO */
+@media (max-width: 768px) {
+  header h1 {
+    font-size: 28px;
+  }
+
+  section img {
+    width: 90%;
+    height: auto;
+  }
+}
